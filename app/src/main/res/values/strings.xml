@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Gabungan Pertemuan 5 + tambahan Pertemuan 6.
+<!-- Gabungan Pertemuan 5 + tambahan Pertemuan 6 + tambahan Pertemuan 11 + tambahan Pertemuan 12.
      Tambahkan ke strings.xml proyek kalian (jangan menduplikasi
      app_name atau nama lain yang sudah ada). -->
 <resources>
@@ -15,4 +15,26 @@
     <!-- TAMBAHAN Pertemuan 6 -->
     <string name="judul_tentang">Tentang Saya</string>
     <string name="tombol_kembali">Kembali</string>
+    <!-- TAMBAHAN Pertemuan 11 -->
+    <string name="memuat_data">Memuat data pengguna...</string>
+    <string name="pengguna_dimuat">Data pengguna berhasil dimuat</string>
+    <string name="gagal_terhubung">Gagal terhubung ke server / periksa koneksi</string>
+    <string name="tombol_muat_user">Muat Data API</string>
+    <string name="tombol_simulasi_coroutine">Simulasi Coroutine (3s)</string>
+    <string name="simulasi_berjalan">Menjalankan simulasi proses lama (3 detik)...</string>
+    <string name="simulasi_selesai">Simulasi Coroutine 3 detik berhasil selesai!</string>
+    <string name="simulasi_toast_selesai">Simulasi Coroutine selesai (UI tidak membekukan)</string>
+    <string name="simulasi_dibatalkan">Simulasi dibatalkan</string>
+    <string name="tombol_muat_kutipan">Muat Kutipan API</string>
+    <string name="memuat_kutipan">Memuat data kutipan...</string>
+    <string name="gagal_kutipan">Gagal memuat kutipan / periksa koneksi</string>
+    <!-- TAMBAHAN Pertemuan 12 -->
+    <string name="fitur_perangkat">Fitur Perangkat</string>
+    <string name="judul_fitur">Eksplorasi Fitur Perangkat</string>
+    <string name="subjudul_fitur">Uji Notifikasi, Kamera Bawaan, dan Lokasi Terakhir</string>
+    <string name="tombol_notifikasi">Tampilkan Notifikasi</string>
+    <string name="tombol_kamera">Ambil Foto</string>
+    <string name="tombol_lokasi">Lihat Lokasi Terakhir</string>
+    <string name="desc_foto_kamera">Hasil foto kamera bawaan</string>
+    <string name="status_awal_perangkat">Status: siap menguji notifikasi, kamera, atau lokasi.</string>
 </resources>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_pink"
+    android:orientation="horizontal"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="12dp"
+    android:baselineAligned="false">
+
+    <!-- Kolom Kiri: Foto Profil & Judul -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.85"
+        android:layout_marginEnd="14dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivFoto"
+            android:layout_width="104dp"
+            android:layout_height="104dp"
+            android:layout_marginBottom="10dp"
+            android:contentDescription="@string/desc_foto"
+            android:scaleType="centerCrop"
+            android:src="@drawable/nisa" />
+
+        <TextView
+            android:id="@+id/tvJudul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="♡ Profil Saya ♡"
+            android:textColor="#884A5B"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="🌸 💖 🌸"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- Kolom Kanan: Form Input & Tombol Aksi -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.15"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingVertical="4dp">
+
+            <!-- Container Form Input -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="6dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="2dp"
+                    android:text="🌷 Masukkan Data Diri 🌷"
+                    android:textColor="#C8A2A8"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/etNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nama Kamu"
+                    android:inputType="textPersonName|textCapWords"
+                    android:paddingHorizontal="4dp"
+                    android:paddingVertical="3dp"
+                    android:textColor="#5A3D40"
+                    android:textColorHint="#D8B2B8"
+                    android:textSize="13sp" />
+
+                <EditText
+                    android:id="@+id/etEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email Kamu"
+                    android:inputType="textEmailAddress"
+                    android:paddingHorizontal="4dp"
+                    android:paddingVertical="3dp"
+                    android:textColor="#5A3D40"
+                    android:textColorHint="#D8B2B8"
+                    android:textSize="13sp" />
+
+                <EditText
+                    android:id="@+id/etTahunLahir"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Tahun Lahir (mis. 2006)"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:paddingHorizontal="4dp"
+                    android:paddingVertical="3dp"
+                    android:textColor="#5A3D40"
+                    android:textColorHint="#D8B2B8"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+            <!-- Baris Batal & Simpan -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnBatal"
+                    android:layout_width="0dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:text="Batal"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#B76E79" />
+
+                <Button
+                    android:id="@+id/btnSimpan"
+                    android:layout_width="0dp"
+                    android:layout_height="42dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:text="Simpan 💖"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="#884A5B" />
+
+            </LinearLayout>
+
+            <!-- Status Validasi / Data Tersimpan -->
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center"
+                android:textColor="#884A5B"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <!-- Tombol Hapus Data Tersimpan -->
+            <Button
+                android:id="@+id/btnHapusSimpan"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginBottom="8dp"
+                android:text="Hapus Data Tersimpan"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:backgroundTint="#A45C68" />
+
+            <!-- Tombol Lihat Pengguna -->
+            <Button
+                android:id="@+id/btnLihatPengguna"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginBottom="8dp"
+                android:text="Lihat Pengguna"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:backgroundTint="#884A5B" />
+
+            <!-- Tombol Lihat Kutipan -->
+            <Button
+                android:id="@+id/btnLihatKutipan"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:text="Lihat Kutipan"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:backgroundTint="#884A5B" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

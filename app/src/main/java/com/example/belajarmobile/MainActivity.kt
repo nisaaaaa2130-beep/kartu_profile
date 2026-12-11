@@ -32,6 +32,7 @@ class MainActivity : AppCompatActivity() {
         val btnHapusSimpan = findViewById<Button>(R.id.btnHapusSimpan)
         val btnLihatPengguna = findViewById<Button>(R.id.btnLihatPengguna)
         val btnLihatKutipan = findViewById<Button>(R.id.btnLihatKutipan)
+        val btnFiturPerangkat = findViewById<Button>(R.id.btnFiturPerangkat)
 
         val prefs = getSharedPreferences(PREFS_PROFIL, Context.MODE_PRIVATE)
         val namaTersimpan = prefs.getString(KEY_NAMA_TERAKHIR, "") ?: ""
@@ -137,13 +138,32 @@ class MainActivity : AppCompatActivity() {
         }
 
         btnLihatPengguna.setOnClickListener {
+            if (isFastDoubleClick()) return@setOnClickListener
             val intent = Intent(this, UserListActivity::class.java)
             startActivity(intent)
         }
 
         btnLihatKutipan.setOnClickListener {
+            if (isFastDoubleClick()) return@setOnClickListener
             val intent = Intent(this, QuoteListActivity::class.java)
             startActivity(intent)
         }
+
+        btnFiturPerangkat.setOnClickListener {
+            if (isFastDoubleClick()) return@setOnClickListener
+            val intent = Intent(this, DeviceActivity::class.java)
+            startActivity(intent)
+        }
+    }
+
+    private var lastClickTime: Long = 0
+
+    private fun isFastDoubleClick(): Boolean {
+        val currentTime = android.os.SystemClock.elapsedRealtime()
+        if (currentTime - lastClickTime < 600) {
+            return true
+        }
+        lastClickTime = currentTime
+        return false
     }
 }
